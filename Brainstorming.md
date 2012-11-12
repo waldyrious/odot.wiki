@@ -15,3 +15,21 @@ If such problems occur, we should look into alternatives:
 ## Sync services to support?
 
 An investigation into the most popular ones is needed (google docs, skydrive, etc...)
+
+## Human-readable text format?
+
+Instead of JSON for storage, we could implement a more human-readable/editable text format.
+
+Perhaps using a structure like:
+```
+* [ ] Task 1
+* [ ] Task 2
+      \tags:lorem, ipsum, dolor
+** [x] Sub-task 2.1
+       \created:YYYY-MM-DD-hh-mm-ss
+       \priority:3
+```
+...or something similar. Is there an existing markup that can do this, without having to reinvent the wheel? Markdown, [YAML](http://en.wikipedia.org/wiki/YAML), [OGDL](http://ogdl.sourceforge.net/examples.htm)... existing text-based formats (todo.txt, org-mode, Checkvist's text export)?
+
+This could make the todo list editable in text-based interfaces such as consoles (as todo.txt does)
+but it could also reduce the format's parseability. A standard format (and one that has widespread implementations) is a must if this approach is considered.
