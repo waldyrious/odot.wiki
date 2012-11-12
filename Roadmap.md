@@ -12,6 +12,7 @@
 ### Version 2
 * JSON file stored in Dropbox:
     * Read/write using [Dropbox API](https://www.dropbox.com/developers/reference/api)
+    * Fully client-side
     * Bonus: multiple accounts possible (Dropbox account required)
     * Bonus: version control of the JSON file
 * More features:
@@ -28,8 +29,11 @@
 * Automatic sorting by importance (due date + priority)
 
 ### Future
-* Desktop & mobile apps, to allow offline access
+* Desktop ([AppJS][]) & mobile apps ([PhoneGap][]), to allow offline access
+    * HTML+CSS+JS codebase should be mostly reusable
 * More sync providers (Google Drive, MS SkyDrive, Ubuntu One, iCloud/iDisk, Box.net, others?)
 * ...
 
 [MLO]: http://www.mylifeorganized.net/Video/Screencast-Overview.htm
+[AppJS]: https://github.com/appjs/appjs
+[PhoneGap]: http://phonegap.com/
