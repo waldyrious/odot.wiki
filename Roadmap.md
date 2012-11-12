@@ -20,7 +20,7 @@
 
 ### Version 3
 * Add "agenda" view (maybe use tabs, as in [MyLifeOrganized][MLO])
-    * auto-advance as in [TeuxDeux](http://teuxdeux.com)
+    * auto-advance (as in [TeuxDeux](http://teuxdeux.com))
 * Recurring tasks
 * Effort (hours)
 * Due dates
