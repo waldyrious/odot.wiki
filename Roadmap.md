@@ -12,8 +12,9 @@
 ### Version 2
 * JSON file stored in Dropbox:
     * Read/write using [Dropbox API](https://www.dropbox.com/developers/reference/api)
-    * Fully client-side
+    * Fully client-side.
     * Bonus: multiple accounts possible (Dropbox account required)
+    * Bonus: user data remains in their full ownership, nothing is stored on the server
     * Bonus: version control of the JSON file
 * More features:
     * Hoisting (zooming into a branch) using a dedicated button (magnifier icon?) (as in Workflowy)
