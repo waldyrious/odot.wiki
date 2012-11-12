@@ -1,0 +1,35 @@
+### Version 1
+* Simple outliner (tree-like, hierarchical text viewer/editor)
+* Single-user implementation
+* Reads data from a JSON file using ajax; uses a server-based script to periodically write to the file.
+* User interaction:
+    * Click/tap: mark item as done (strikethrough, fade out)
+    * Double-Click/tap: edit item in-place (as in [Workflowy](http://workflowy.com))
+    * Click-drag: drag-n-drop item around the tree
+    * Keyboard navigation (as in [Checkvist](http://checkvist.com))
+* Works well on mobile phones, with large enough target areas for finger-based manipulation.
+
+### Version 2
+* JSON file stored in Dropbox:
+    * Read/write using [Dropbox API](https://www.dropbox.com/developers/reference/api)
+    * Bonus: multiple accounts possible (Dropbox account required)
+    * Bonus: version control of the JSON file
+* More features:
+    * Hoisting (zooming into a branch) using a dedicated button (magnifier icon?) (as in Workflowy)
+    * ...
+
+### Version 3
+* Add "agenda" view (maybe use tabs, as in [MyLifeOrganized][MLO])
+    * auto-advance as in [TeuxDeux](http://teuxdeux.com)
+* Recurring tasks
+* Effort (hours)
+* Due dates
+* Priority
+* Automatic sorting by importance (due date + priority)
+
+### Future
+* Desktop & mobile apps, to allow offline access
+* More sync providers (Google Drive, MS SkyDrive, Ubuntu One, iCloud/iDisk, Box.net, others?)
+* ...
+
+[MLO]: http://www.mylifeorganized.net/Video/Screencast-Overview.htm
