@@ -9,6 +9,7 @@
     * Keyboard navigation (as in [Checkvist](http://checkvist.com))
 * Works well on mobile phones, with large enough target areas for finger-based manipulation.
     * Using [device.js](https://github.com/borismus/device.js) or alternatives
+    * Inspiration: [Clear](http://www.realmacsoftware.com/clear/), ...
 
 ### Version 2
 * JSON file stored in Dropbox:
