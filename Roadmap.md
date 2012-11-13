@@ -8,6 +8,7 @@
     * Click-drag: drag-n-drop item around the tree
     * Keyboard navigation (as in [Checkvist](http://checkvist.com))
 * Works well on mobile phones, with large enough target areas for finger-based manipulation.
+    * Using [device.js](https://github.com/borismus/device.js) or alternatives
 
 ### Version 2
 * JSON file stored in Dropbox:
