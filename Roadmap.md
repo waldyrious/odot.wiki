@@ -82,7 +82,7 @@
 * Automatic sorting by importance (due date + priority)
 
 ### Future
-* Desktop ([AppJS][]) & mobile apps ([PhoneGap][]), to allow offline access
+* Desktop ([AppJS][]) & mobile apps ([PhoneGap][]), to allow [offline][] access
     * HTML+CSS+JS codebase should be mostly reusable
 * More sync providers (Google Drive, MS SkyDrive, Ubuntu One, iCloud/iDisk, Box.net, others?)
 * ...
@@ -90,3 +90,4 @@
 [MLO]: http://www.mylifeorganized.net/Video/Screencast-Overview.htm
 [AppJS]: https://github.com/appjs/appjs
 [PhoneGap]: http://phonegap.com/
+[offline]: http://blog.joelambert.co.uk/2012/11/26/offline-first-a-better-html5-user-experience/
