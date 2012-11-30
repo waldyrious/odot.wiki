@@ -56,7 +56,7 @@
     <td>tap plus sign</td>
   </tr>
 </table>
-    1. as in [Workflowy](http://workflowy.com)
+    1. as in [Workflowy](http://workflowy.com). See also: http://html5demos.com/contenteditable
     2. strikethrough / fade out...
     3. if item has children, a dialog will ask whether to delete or detach them
 
