@@ -64,6 +64,9 @@
 ### Version 2
 * JSON file stored in Dropbox:
     * Read/write using [Dropbox API](https://www.dropbox.com/developers/reference/api)
+        * [dtjm/opensource.textdropapp.com](https://github.com/dtjm/opensource.textdropapp.com)
+        * [joemccann/dillinger](https://github.com/joemccann/dillinger)
+        * [kenotron/sourcekit](https://github.com/kenotron/sourcekit/)
     * Fully client-side.
     * Bonus: multiple accounts possible (Dropbox account required)
     * Bonus: user data remains in their full ownership, nothing is stored on the server
