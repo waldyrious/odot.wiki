@@ -1,3 +1,5 @@
+# Notes
+
 ## Text-based storage?
 
 It has several advantages:
