@@ -35,3 +35,7 @@ Perhaps using a structure like:
 
 This could make the todo list editable in text-based interfaces such as consoles (as todo.txt does)
 but it could also reduce the format's parseability. A standard format (and one that has widespread implementations) is a must if this approach is considered.
+
+## Fallback to native browser code?
+
+* See HTML5's [<details>](http://www.quackit.com/html_5/tags/html_details_tag.cfm) tag
