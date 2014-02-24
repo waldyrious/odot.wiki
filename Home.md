@@ -38,4 +38,9 @@ but it could also reduce the format's parseability. A standard format (and one t
 
 ## Fallback to native browser code?
 
-* See HTML5's [&lt;details>](http://www.quackit.com/html_5/tags/html_details_tag.cfm) tag
+* this would implement the tree mechanism without javascript
+* See HTML5's [&lt;details>](http://www.quackit.com/html_5/tags/html_details_tag.cfm) tag (is there a shim for this?)
+
+## Interface to another service?
+* [todo.txt](http://todotxt.com/)? ([example](http://todo.martinsgill.co.uk/)).
+* [Checkvist](https://checkvist.com/auth/api)?
