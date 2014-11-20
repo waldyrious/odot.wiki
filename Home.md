@@ -10,9 +10,10 @@ It has several advantages:
 however, it might make the tool perform slowly, especially as the file grows
 (which inevitably will happen, since tasks marked as done are hidden, not deleted, to provide an archive)
 
-If such problems occur, we should look into alternatives:
+If/when such problems occur, we should look into alternatives:
 * store two files, "todo" and "done"?
 * use a proper database (e.g. sqlite)?
+* still use a single text file, but version it using git?
 
 ## Sync services to support?
 
