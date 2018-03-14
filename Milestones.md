@@ -64,4 +64,45 @@
 4. if item has children, a dialog will ask whether to delete or detach them
 5. keep [this](https://medium.com/design-ux/a7c3b7b408ee) in mind
 
-#v2: 
+# v2: multiple users
+
+* Outline stored in Dropbox (like [Fargo](http://fargo.io)):
+    * Read/write using [Dropbox API](https://www.dropbox.com/developers/reference/api)
+        * [dtjm/opensource.textdropapp.com](https://github.com/dtjm/opensource.textdropapp.com)
+        * [joemccann/dillinger](https://github.com/joemccann/dillinger)
+        * [kenotron/sourcekit](https://github.com/kenotron/sourcekit/)
+        * [Dropbox API v2 explorer](https://dropbox.github.io/dropbox-api-v2-explorer/)
+    * Fully client-side.
+    * Format will likely be a human-readable (but machine parseable) text file (JSON), perhaps with an OPML copy generated at the same time or on-demand (export), backed by a sqlite database (for completed tasks, deleted tasks, previous versions of current tasks, etc.). More details on the [wiki](https://github.com/waldir/odot/wiki).
+    * Bonus: multiple accounts possible (Dropbox account required)
+    * Bonus: user data remains in their full ownership, nothing is stored on the server
+    * Bonus: version control of the JSON file
+
+# v3: more features
+
+* Hoisting (zooming into a branch) using a dedicated button (magnifier icon?) (as in Workflowy)
+* Priority
+
+# v4: time-based features
+
+* Add "agenda" view (maybe use tabs, as in [MyLifeOrganized][MLO])
+    * auto-advance (as in [TeuxDeux](http://teuxdeux.com))
+* Recurring tasks
+* Effort (hours)
+* Due dates
+* Automatic sorting by importance (due date + priority)
+
+[MLO]: http://www.mylifeorganized.net/Video/Screencast-Overview.htm
+
+# v5: offline
+
+* Desktop ([AppJS][]) & mobile apps ([PhoneGap][]), to allow [offline][] access
+    * HTML+CSS+JS codebase should be mostly reusable
+
+[AppJS]: https://github.com/appjs/appjs
+[PhoneGap]: http://phonegap.com/
+[offline]: http://blog.joelambert.co.uk/2012/11/26/offline-first-a-better-html5-user-experience/
+
+# future
+
+* More sync providers (Google Drive, MS SkyDrive, Ubuntu One, iCloud/iDisk, Box.net, others?)
