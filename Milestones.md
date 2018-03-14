@@ -73,7 +73,8 @@
         * [kenotron/sourcekit](https://github.com/kenotron/sourcekit/)
         * [Dropbox API v2 explorer](https://dropbox.github.io/dropbox-api-v2-explorer/)
     * Fully client-side.
-    * Format will likely be a human-readable (but machine parseable) text file (JSON), perhaps with an OPML copy generated at the same time or on-demand (export), backed by a sqlite database (for completed tasks, deleted tasks, previous versions of current tasks, etc.). More details on the [wiki](https://github.com/waldir/odot/wiki).
+    * Format will likely be a human-readable (but machine parseable) text file (JSON), perhaps with an OPML copy generated at the same time or on-demand (export), backed by a sqlite database (for completed tasks, deleted tasks, previous versions of current tasks, etc.).
+        * More details [here](https://github.com/waldyrious/odot/wiki#human-readable-text-format).
     * Bonus: multiple accounts possible (Dropbox account required)
     * Bonus: user data remains in their full ownership, nothing is stored on the server
     * Bonus: version control of the JSON file
