@@ -62,7 +62,7 @@
 2. strikethrough / fade out...
 3. Checkvist doesn't apply ctrl+arrow before item is created, but tab does work
 4. if item has children, a dialog will ask whether to delete or detach them
-5. keep [this](https://medium.com/design-ux/a7c3b7b408ee) in mind
+5. To keep in mind: [J, K, or How to choose keyboard shortcuts for web applications](https://medium.com/@sashika/j-k-or-how-to-choose-keyboard-shortcuts-for-web-applications-a7c3b7b408ee)
 
 # v2: multiple users
 
