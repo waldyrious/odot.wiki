@@ -66,7 +66,7 @@
 
 # v2: multiple users
 
-* Outline stored in Dropbox (like [Fargo](http://fargo.io)):
+* Outline stored in Dropbox (like the defunct [Fargo](http://web.archive.org/web/20170707123548/http://fargo.io:80/)):
     * Read/write using [Dropbox API](https://www.dropbox.com/developers/reference/api)
         * [dtjm/opensource.textdropapp.com](https://github.com/dtjm/opensource.textdropapp.com)
         * [joemccann/dillinger](https://github.com/joemccann/dillinger)
